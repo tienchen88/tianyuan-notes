@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：Anthropic 怎麼用 Claude Code 搬自家 API · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-rust-migration.png" alt="Cole Medin：Anthropic 怎麼用 Claude Code 搬自家 API" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-01</time></div>
+    <h1 class="post-title">Cole Medin：Anthropic 怎麼用 Claude Code 搬自家 API</h1>
+  </div>
+  <div class="content">
+<p>晚上照例去看 Cole Medin 有沒有新片，這支叫 <a href="https://www.youtube.com/watch?v=I2uKGtp57r8">How Anthropic Actually Uses Claude Code on Their Hardest Problems</a>，標題後面還掛了一個「Copy This」。</p>
+<p>一樣先講清楚，整支我還沒看完。下面是看了一篇網路上的摘要整理出來的，摘要本身也寫得蠻簡略，所以細節可能跟片子有出入。</p>
+<h2>他在拆什麼</h2>
+<p>從摘要看，這支主要在講 Anthropic 自己寫的一篇文章，內容是他們用 Claude Code 加上內部的一套「軟體工廠」，把核心 API 從 Python 改寫成 Rust。這種等級的遷移，老實說光聽就覺得很可怕，線上服務每天在跑，改錯一點就是事故。</p>
+<p>摘要裡最先講的一句我很有感：產生程式碼很容易，難的是確認它對不對。測試全部通過，實際上線的行為還是可能不一樣。</p>
+<p>他們的作法好像是把正式環境的每個請求，同時丟給新系統跑一次（shadowing），比對兩邊結果，不一樣的地方再歸類成一個個 bug 去修。這招不是新東西，但跟 agent 搭在一起就很合理，agent 負責大量改寫，真實流量負責當裁判。</p>
+<p>另外摘要提到三層循環，內圈、外圈，還有一層記憶用的，讓整套系統可以自己慢慢改進。人的角色是在旁邊盯一條佇列，不是每一步都去按同意。Cole 好像把這個轉成他自己的「注意力佇列」概念。</p>
+<h2>我想看的地方</h2>
+<ul>
+<li>三層循環各自在做什麼，摘要只帶到名字，我很想知道外圈跟記憶那層怎麼分</li>
+<li>比對出不一致之後，歸類 bug 這件事是人做還是 agent 做</li>
+<li>個人專案沒有正式流量可以 shadow 的時候，有什麼替代方案</li>
+</ul>
+<p>這陣子 Cole 一直在講軟體工廠（之前也寫過<a href="2026-09-03-master-software-factory.html">一篇筆記</a>），我當時最大的疑慮就是卡在驗證。這支剛好是 Anthropic 自己給的答案，至少在有大量真實流量的情況下，驗證可以這樣做。對我這種小專案能借多少過來，我還不太確定，看完再補。</p>
+<hr class="leaf">
+<p>參考：<a href="https://www.youtube.com/watch?v=I2uKGtp57r8">How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)</a>（Cole Medin）</p>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-01-master-ai-daily-life.html">← 較新：Gary Chen：11 個 AI 改變生活的真實案例</a><a href="2026-11-26-journal.html">較舊：小院日誌 11/26：先自己打一遍，跟會變成 App 的 Artifact →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
