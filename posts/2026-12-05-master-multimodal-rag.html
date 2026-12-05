@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：文件、表格、圖片混在一起的 RAG 要用什麼平台 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-multimodal-rag.png" alt="Cole Medin：文件、表格、圖片混在一起的 RAG 要用什麼平台" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-05</time></div>
+    <h1 class="post-title">Cole Medin：文件、表格、圖片混在一起的 RAG 要用什麼平台</h1>
+  </div>
+  <div class="content">
+<p>同一個晚上 Cole Medin 上的第二支，<a href="https://www.youtube.com/watch?v=JyM5PgNwF2o">Best platform for production RAG across documents, tables, and images</a>。第一支講 Agentic RAG 的成本，我寫在<a href="2026-12-05-master-agentic-rag-cost.html">這篇</a>。</p>
+<p>一樣先說，這支我還沒看，網路上也還沒看到整理，以下是看標題的預期，內容可能猜錯。</p>
+<h2>為什麼會想看</h2>
+<p>做 RAG 我覺得最容易出事的，是前面把資料吃進來那一段，檢索反而其次。純文字還好，一遇到 PDF 裡的表格就開始亂，欄位對不起來，數字跟標題分家。圖片更麻煩，要嘛直接被丟掉，要嘛只剩一行很空的描述。</p>
+<p>市面上的解析工具一大堆，看介紹好像各有擅長的格式，真要選一個常常不知道從哪下手。所以標題寫「best platform」我蠻好奇他會選誰，還是他其實會說沒有一個全包的，要看資料長什麼樣子。</p>
+<p>標題裡的 production 也是重點。自己玩玩跟正式上線差很多，上線要考慮更新資料、成本、出錯的時候查得到原因，這些在 demo 裡通常不會出現。</p>
+<h2>我想確認的</h2>
+<ul>
+<li>他比較了哪幾個平台，是開源自架的還是雲端服務</li>
+<li>表格是轉成文字、轉成結構化資料，還是整張當圖片處理</li>
+<li>圖片是靠多模態模型描述，還是直接做圖像向量</li>
+<li>他最後推薦的那個，缺點是什麼</li>
+</ul>
+<p>其實我比較在意最後一點。推薦文看多了，真正有用的常常是作者順口提到「這裡它會卡」的那一兩句。看完再回來補心得。</p>
+<hr class="leaf">
+<p>參考：<a href="https://www.youtube.com/watch?v=JyM5PgNwF2o">Best platform for production RAG across documents, tables, and images</a>（Cole Medin）</p>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-05-master-agentic-rag-cost.html">← 較新：Cole Medin：Agentic RAG 每問一次就燒一次 token</a><a href="2026-12-03-journal.html">較舊：小院日誌 12/03：妄想的提示詞，和一支還是會需要的 agent →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>

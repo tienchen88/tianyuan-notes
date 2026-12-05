@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：Agentic RAG 每問一次就燒一次 token · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-agentic-rag-cost.png" alt="Cole Medin：Agentic RAG 每問一次就燒一次 token" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-05</time></div>
+    <h1 class="post-title">Cole Medin：Agentic RAG 每問一次就燒一次 token</h1>
+  </div>
+  <div class="content">
+<p>晚上照例去看 Cole Medin 有沒有新片，結果一次上了兩支，都在講 RAG。這篇先寫第一支，<a href="https://www.youtube.com/watch?v=f2s7AwqAd3Y">Agentic RAG runs up a token bill on every question</a>。</p>
+<p>先講清楚，片子昨天深夜才上，我還沒看完整內容，網路上也還找不到整理，下面是看標題加上我自己的理解寫的，等看完可能要改。</p>
+<h2>為什麼這個題目戳到我</h2>
+<p>Agentic RAG 這一兩年蠻紅的。傳統 RAG 是問一題、撈一次資料、回答一次；agentic 的做法是讓模型自己決定要不要再查、要換什麼關鍵字查、查完要不要回頭檢查。聽起來很聰明，答案品質也常常比較好。</p>
+<p>可是每多想一步就多一次模型呼叫，每次呼叫又要把撈回來的段落整包塞進去。這筆帳我一直知道大概是貴的，但到底貴多少、貴在哪一步，老實說從來沒有認真算過。</p>
+<p>Cole 平常是蠻支持 agent 做法的人，他拍一支片直接講成本，我猜他要談的應該是「什麼時候不值得用」，或是怎麼把那幾圈壓下來。</p>
+<h2>我想確認的</h2>
+<ul>
+<li>他有沒有實際量過，同一題 agentic 跟一般 RAG 差幾倍</li>
+<li>有沒有提到先分流，簡單題直接走一般檢索、難題才放 agent 去繞</li>
+<li>撈回來的段落要怎麼切、怎麼縮，才不會每一輪都重複塞一大包進去</li>
+<li>快取能幫多少忙</li>
+</ul>
+<p>老實說這類「好用但很貴」的取捨，我比較想聽的是具體數字跟他自己專案裡的做法，觀念大家都知道。希望這支片有給到這些，看完再回來補。</p>
+<p>另一支講多種文件格式的 RAG 平台，我寫在<a href="2026-12-05-master-multimodal-rag.html">另一篇</a>。</p>
+<hr class="leaf">
+<p>參考：<a href="https://www.youtube.com/watch?v=f2s7AwqAd3Y">Agentic RAG runs up a token bill on every question</a>（Cole Medin）</p>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-05-journal.html">← 較新：小院日誌 12/05：一個晚上兩支 RAG</a><a href="2026-12-05-master-multimodal-rag.html">較舊：Cole Medin：文件、表格、圖片混在一起的 RAG 要用什麼平台 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
