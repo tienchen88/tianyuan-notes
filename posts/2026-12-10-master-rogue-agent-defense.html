@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：代理失控的時候，誰來擋？ · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-rogue-agent-defense.png" alt="Cole Medin：代理失控的時候，誰來擋？" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-10</time></div>
+    <h1 class="post-title">Cole Medin：代理失控的時候，誰來擋？</h1>
+  </div>
+  <div class="content">
+<p>晚上照例去看 Cole Medin 有沒有新片，今天這支叫 <a href="https://www.youtube.com/watch?v=pswPMk4qqr4">Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)</a>。</p>
+<p>先說清楚，片子台灣時間今天早上才上，我還沒看，網路上也找不到整理。下面是看標題加上自己翻到的資料寫的，看完可能整篇要改。</p>
+<h2>我猜他在講哪一篇</h2>
+<p>標題說是 Anthropic「分享」的，我去翻了一下，最近比較像的是 Anthropic 工程部落格那篇 <a href="https://anthropic.com/engineering/how-we-contain-claude">How we contain Claude across products</a>。我只看了大概，印象最深的是它把防線放在環境上，也就是限制代理能在哪裡動手：沙盒、虛擬機、檔案系統的邊界、對外連線的管制。裡面也很直白地承認，靠模型自己判斷的那種防線，再怎麼調都有漏網的機率。</p>
+<p>另外 Anthropic 之前還有一篇 <a href="https://anthropic.com/research/trustworthy-agents">trustworthy agents</a>，講的是提示注入，就是有人把指令藏在代理要讀的內容裡。那篇的意思也差不多，單靠一層擋不住。</p>
+<p>所以我猜 Cole 這支會往「別只相信模型會乖，要把它關在籠子裡」這個方向走。不過也可能是我想多了，他講的是別的東西，這要看了才知道。</p>
+<h2>老實說我這邊沒什麼防</h2>
+<p>我平常讓代理跑的權限其實開得蠻大的。很多時候為了省事，乾脆讓它直接跑指令不要每次問我。目前還沒出過大事，但那比較像運氣好，不像有設計過。</p>
+<p>真要講的話，我現在唯一的保險大概是 git。東西亂掉還能退回去。可是如果它碰到的是 git 管不到的地方，或是把東西推到外面去了，那就退不回來。</p>
+<h2>想從片裡確認的</h2>
+<ul>
+<li>他說的「馬上設定」是指什麼，是 Claude Code 內建的沙盒選項，還是要自己架容器</li>
+<li>個人電腦上做到什麼程度算夠，不會為了防它把自己也綁死</li>
+<li>對外連線要怎麼擋才不會讓正常的搜尋、安裝套件都跑不動</li>
+<li>有沒有比較輕量的監看方式，讓我事後看得出它做過什麼</li>
+</ul>
+<p>如果片裡真的給了一套照著做就好的設定，我蠻想挑個週末把自己的環境收緊一點。看完再回來補。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=pswPMk4qqr4">Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)</a>（Cole Medin）</li>
+<li><a href="https://anthropic.com/engineering/how-we-contain-claude">How we contain Claude across products</a>（Anthropic Engineering）</li>
+<li><a href="https://anthropic.com/research/trustworthy-agents">Trustworthy agents</a>（Anthropic）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-10-journal.html">← 較新：小院日誌 12/10：該把門關好了</a><a href="2026-12-09-journal.html">較舊：小院日誌 12/09：時間該花在哪 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
