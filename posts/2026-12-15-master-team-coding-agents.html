@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：一整個團隊怎麼一起跑 coding agent · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-team-coding-agents.png" alt="Cole Medin：一整個團隊怎麼一起跑 coding agent" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-15</time></div>
+    <h1 class="post-title">Cole Medin：一整個團隊怎麼一起跑 coding agent</h1>
+  </div>
+  <div class="content">
+<p>晚上照例去看 Cole Medin 有沒有新片，上一支第二大腦才寫完兩天，這次換成 <a href="https://www.youtube.com/watch?v=X0dchaShHMQ">How to Run Coding Agents Across a Whole Team</a>。</p>
+<p>先講清楚，片子我還沒看。台灣時間昨晚才上，網路上搜不到針對這支的整理，下面是周邊資料加上我自己的猜測，看完大概要改。</p>
+<h2>我猜他會講什麼</h2>
+<p>Cole 這一年一直在弄 Archon。它一開始是個管知識和任務的小工具，今年整個改寫，變成用 YAML 定義開發流程的引擎：規劃、實作、驗證、code review、開 PR，一個階段一個階段排好，AI 負責填每一步的內容。有人整理過幾個重點：</p>
+<ul>
+<li>流程定義檔直接放進專案 repo，團隊裡每個人跑的是同一套流程</li>
+<li>每次執行都開一個獨立的 git worktree，不會兩個 agent 搶同一份檔案</li>
+<li>專案裡放同名的檔案就能蓋掉預設流程，各組可以自己調</li>
+</ul>
+<p>所以我猜這支片多半跟 Archon 有關，不過這純粹是我猜的，他也可能只是在講觀念。</p>
+<p>另外翻到幾篇別人寫的，講法還蠻一致的：先從一份大家共用的 context 檔開始，比裝什麼工具都有用；平行跑的 agent 要隔離工作區；人一多，真正卡住的會是 review 的人手。最後這點我蠻有感，agent 寫得再快，總要有人看過才敢合進去。</p>
+<h2>對照我自己</h2>
+<p>我現在都是一個人跟 Claude Code 對話，那份描述背景的檔案也只有我自己在改。如果換成好幾個人一起用，誰能改那份檔、改了要不要討論，我其實想不太出來會長怎樣。</p>
+<h2>想從片裡確認的</h2>
+<ul>
+<li>團隊共用的規則檔，他怎麼處理大家意見不一樣的時候</li>
+<li>agent 的權限是每個人自己設，還是統一管</li>
+<li>review 塞車他有沒有解法，還是乾脆讓 agent 先互相 review 一輪</li>
+<li>小團隊（兩三個人）跟大公司的做法差多少</li>
+</ul>
+<p>看完再回來補。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=X0dchaShHMQ">How to Run Coding Agents Across a Whole Team</a>（Cole Medin）</li>
+<li><a href="https://github.com/coleam00/archon">coleam00/archon</a>（GitHub）</li>
+<li><a href="https://agentsroom.dev/blog/scale-ai-coding-agents-dev-team">How to Scale AI Coding Agents Across a Dev Team</a></li>
+<li><a href="https://addyosmani.com/blog/code-agent-orchestra/">The Code Agent Orchestra</a>（Addy Osmani）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-15-journal.html">← 較新：小院日誌 12/15：一群人怎麼一起養 agent</a><a href="2026-12-14-journal.html">較舊：小院日誌 12/14：Grok Bot 先記著 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
