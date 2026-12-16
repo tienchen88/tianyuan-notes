@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：AI agent 為什麼一上線就壞 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-agents-break-production.png" alt="Cole Medin：AI agent 為什麼一上線就壞" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-16</time></div>
+    <h1 class="post-title">Cole Medin：AI agent 為什麼一上線就壞</h1>
+  </div>
+  <div class="content">
+<p>晚上照例去看 Cole Medin 有沒有新片，昨天才寫完團隊一起跑 coding agent 那支，今天又多了一支：<a href="https://www.youtube.com/watch?v=doT2Ngir3KA">Why AI Agents Break in Production (And How to Make Them Unbreakable)</a>。</p>
+<p>一樣先講清楚，片子我還沒看。台灣時間今天早上才上，網路上還搜不到針對這支的整理，下面是我翻別人寫的同主題文章，加上一點自己的猜測。</p>
+<h2>別人整理過的幾種壞法</h2>
+<p>這個題目其實這一年被寫過很多次，幾篇看下來重複出現的大概是這幾種：</p>
+<ul>
+<li>錯誤會疊加。IEEE 那篇訪談舉了個例子，每一步有一成機率出錯，串七步下來整條流程只剩不到五成會成功。這個數字我算了一下，0.9 的七次方確實是 0.48 左右，蠻嚇人的</li>
+<li>context 塞太滿，agent 開始忘記前面的指示，或乾脆自己編工具參數</li>
+<li>周邊系統在變。工具的 schema 改了、登入憑證過期了，模型本身沒問題，是外面的東西動了</li>
+<li>停不下來。沒有明確的結束條件，就在那邊繞圈</li>
+<li>權限給太大，出事的時候傷害範圍跟著變大</li>
+</ul>
+<p>另外 Arize 有一段我覺得講得很實在：agent 本來就不是每次都跑一樣的結果，所以跑過一次成功什麼也證明不了，要看很多次重跑和真實流量下的表現。</p>
+<h2>我猜他會講什麼</h2>
+<p>Cole 這陣子一直在推 Archon，把開發流程拆成規劃、實作、驗證、review 一段一段的。標題說「unbreakable」，我猜他的解法多半跟這個方向有關：每一步之後有檢查點，不讓錯誤一路往下傳。不過這是我猜的，他也可能是講 guardrails 或測試的做法。</p>
+<h2>對照我自己</h2>
+<p>我自己有幾個固定會跑的小流程，壞的時候老實說大部分都不是模型笨，是某個路徑換了、某個檔案格式變了，或是網路那一下剛好斷掉。所以「周邊系統在變」這一點我最有感。只是我目前的做法很陽春，就是出事了再去看 log，沒有什麼事前的防護。</p>
+<h2>想從片裡確認的</h2>
+<ul>
+<li>他說的 unbreakable 是指不出錯，還是出錯了能自己接回來</li>
+<li>驗證那一步他用另一個 agent 來做，還是寫死的檢查</li>
+<li>小型個人流程需不需要做到那麼完整，還是只適合正式產品</li>
+<li>有沒有他自己真的踩過的例子</li>
+</ul>
+<p>看完再回來補。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=doT2Ngir3KA">Why AI Agents Break in Production (And How to Make Them Unbreakable)</a>（Cole Medin）</li>
+<li><a href="https://www.computer.org/publications/tech-news/trends/ai-agents-fail-production">Why AI Agents Fail in Production</a>（IEEE Computer Society）</li>
+<li><a href="https://arize.com/blog/common-ai-agent-failures/">Why AI Agents Break: A Field Analysis of Production Failures</a>（Arize）</li>
+<li><a href="https://theaiengineer.substack.com/p/why-ai-agents-keep-failing-in-production">Why AI Agents Keep Failing in Production</a></li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-16-journal.html">← 較新：小院日誌 12/16：一個講 agent 會壞，一個講 AI 幫你點滑鼠</a><a href="2026-12-16-master-skydive-seven-min.html">較舊：Gary Chen 七分鐘講 Skydive，我先查了一下這是什麼 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
