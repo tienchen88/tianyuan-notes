@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：寫程式別只用一個模型 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-one-llm-coding.png" alt="Cole Medin：寫程式別只用一個模型" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-17</time></div>
+    <h1 class="post-title">Cole Medin：寫程式別只用一個模型</h1>
+  </div>
+  <div class="content">
+<p>晚上去看 Cole Medin，這兩天他更新得蠻勤，今天又一支：<a href="https://www.youtube.com/watch?v=iUk8zzzqHkU">You NEED to Stop Using One LLM for All Your AI Coding</a>。</p>
+<p>一樣先講，片子我還沒看，搜也搜不到針對這支的整理。下面是我讀了幾篇同主題文章的筆記，加上一點猜測。</p>
+<h2>別人怎麼分工</h2>
+<p>這題這一年很多人寫過，大方向差不多：</p>
+<ul>
+<li>規劃、寫程式、review、測試各用不同的模型，因為沒有一個模型四樣都最強</li>
+<li>有人說分析那一段換成偏推理的模型，想得比較周到，實際寫程式再交給偏寫碼的模型，code 乾淨不少</li>
+<li>簡單的雜事丟給便宜的小模型，貴的留給真正難的地方，成本差很多</li>
+<li>也有人是從風險角度講，全部押在一家，哪天漲價或限流，整條流程就卡住</li>
+</ul>
+<h2>反方向的提醒</h2>
+<p>MindStudio 有一篇我覺得要記一下：同一段對話中途換模型，效果反而可能變差。每個模型有自己的「口音」，格式習慣和預設假設都不太一樣，接手的模型要先猜前一個在想什麼。所以分工的重點在每一段交接要清楚，隨手亂切反而吃虧。</p>
+<h2>我猜他會講什麼</h2>
+<p>Cole 這陣子一直在講把流程拆成規劃、實作、驗證一段一段的，我猜這支是把模型分工放到那個框架裡，每一段指定一個模型。他也常講本地模型，前一支短片就在算雲端 API 和本地跑的成本，所以說不定也會提到哪些段落可以交給本地模型。這些都是我猜的。</p>
+<h2>對照我自己</h2>
+<p>我目前其實大部分時間就是用同一個模型，偶爾跑大量重複的東西才換便宜的。老實說懶得切是主因，每換一個就要重新適應它的脾氣。之前看 Gary Chen 講<a href="2026-08-05-master-model-routing.html">模型分工</a>時就想過要好好排一下，結果一直沒動。</p>
+<h2>想從片裡確認的</h2>
+<ul>
+<li>他實際怎麼配，哪一段用哪個模型</li>
+<li>review 那一段用不同家的模型，是不是真的比較抓得到錯</li>
+<li>交接的時候要傳哪些東西，才不會掉資訊</li>
+<li>個人小專案值不值得搞這麼細</li>
+</ul>
+<p>看完再回來補。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=iUk8zzzqHkU">You NEED to Stop Using One LLM for All Your AI Coding</a>（Cole Medin）</li>
+<li><a href="https://maxicontieri.substack.com/p/ai-coding-tip-029-stop-using-one">AI Coding Tip 029: Stop Using One Model for Everything</a></li>
+<li><a href="https://www.augmentcode.com/blog/the-era-of-single-model-engineering-is-over">The era of single model engineering is over</a>（Augment Code）</li>
+<li><a href="https://www.mindstudio.ai/blog/why-not-switch-models-mid-conversation-ai-coding-agents">Why not switch models mid-conversation</a>（MindStudio）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-17-journal.html">← 較新：小院日誌 12/17：新片排隊，一晚只消化兩支</a><a href="2026-12-17-master-skills-not-agents.html">較舊：Gary Chen：Anthropic 工程師真的不做 agent 了嗎 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>

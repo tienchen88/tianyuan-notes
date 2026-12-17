@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gary Chen：Anthropic 工程師真的不做 agent 了嗎 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-skills-not-agents.png" alt="Gary Chen：Anthropic 工程師真的不做 agent 了嗎" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-17</time></div>
+    <h1 class="post-title">Gary Chen：Anthropic 工程師真的不做 agent 了嗎</h1>
+  </div>
+  <div class="content">
+<p>晚上照例去看 Gary Chen 有沒有新片，標題蠻聳動的：<a href="https://www.youtube.com/watch?v=n_dhqjyCb-U">為什麼 Anthropic 工程師不再打造 AI Agent 了</a>。台灣時間今天下午才上，我還沒看，下面是我自己查的背景，Gary 片裡怎麼講還要看了才知道。</p>
+<h2>這句話大概的出處</h2>
+<p>我猜他講的是 Anthropic 的 Barry Zhang 和 Mahesh Murag 去年在 AI Engineer 大會上的那場演講，題目就叫 <a href="https://www.ai.engineer/talks/CEvIs9y1uog-agent-skills">Don't Build Agents, Build Skills Instead</a>。這場後來被很多人轉述，Business Insider 也寫過一篇。</p>
+<p>照幾篇整理的說法，他們的意思大概是：</p>
+<ul>
+<li>不要每遇到一種用途就從頭做一個新的 agent，留一個通用的 agent，後面接一整個 skill 庫</li>
+<li>模型夠聰明了，缺的是專業知識和做事的步驟，這些可以寫成 skill</li>
+<li>skill 說穿了就是一個資料夾，裡面放說明和腳本，需要時才載入</li>
+<li>他們內部做 skill 的人不只工程師，會計、法務、招募的人也在寫</li>
+</ul>
+<p>不過也有人跳出來說這個標題被傳歪了。Level Up Coding 有一篇就講，Claude Code 本身就是 agent，skill 是疊在 agent 上面的一層設定，所以 Anthropic 的人並沒有停止做 agent，只是不再為每個任務各做一個。我自己讀下來比較認同這個版本，「不再打造」這幾個字應該是為了點閱率吧，只是 Gary 會不會在片裡講清楚，我還不確定。</p>
+<h2>對照我自己</h2>
+<p>這件事我其實蠻有感。今年我在電腦裡累積了不少 skill，做報告的、整理筆記的、比價的，一開始也想過要不要每件事各寫一個小程式，後來發現同一個助手加上一份寫清楚的步驟說明，效果就夠好了，而且改起來快很多。</p>
+<p>但我也遇過反過來的問題：skill 一多，有時候它會挑錯，或兩份說明寫的規則互相打架。這部分演講裡好像沒有多講，不知道 Gary 會不會提。</p>
+<h2>想從片裡確認的</h2>
+<ul>
+<li>他講的是不是同一場演講，還是有更新的出處</li>
+<li>他怎麼解釋「不再打造」，是照字面講，還是會補上其實 agent 還在</li>
+<li>skill 一多之後怎麼管理，有沒有實際建議</li>
+<li>對個人使用者來說，這跟上次他講 Managed Agents 那集的結論有沒有衝突</li>
+</ul>
+<p>看完再回來補。之前他講模型分工那支我也寫過一篇，<a href="2026-08-05-master-model-routing.html">同樣的任務 Token 成本砍一半</a>，有興趣可以一起看。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=n_dhqjyCb-U">為什麼 Anthropic 工程師不再打造 AI Agent 了</a>（Gary Chen）</li>
+<li><a href="https://www.ai.engineer/talks/CEvIs9y1uog-agent-skills">Don't Build Agents, Build Skills Instead</a>（AI Engineer）</li>
+<li><a href="https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work">Building agents with Skills</a>（Anthropic）</li>
+<li><a href="https://levelup.gitconnected.com/anthropic-says-stop-building-ai-agents-heres-what-that-actually-means-tested-on-63-skills-920c2ae41089">Anthropic says stop building AI agents, here's what that actually means</a>（Level Up Coding）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-17-master-one-llm-coding.html">← 較新：Cole Medin：寫程式別只用一個模型</a><a href="2026-12-16-journal.html">較舊：小院日誌 12/16：一個講 agent 會壞，一個講 AI 幫你點滑鼠 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
