@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：176 張 issue，雲端 6.6 美元，筆電電費 0.24 美元 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-local-token-cost.png" alt="Cole Medin：176 張 issue，雲端 6.6 美元，筆電電費 0.24 美元" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-18</time></div>
+    <h1 class="post-title">Cole Medin：176 張 issue，雲端 6.6 美元，筆電電費 0.24 美元</h1>
+  </div>
+  <div class="content">
+<p>Cole Medin 這支短片在我的清單上放了兩天，今天終於輪到它：<a href="https://www.youtube.com/watch?v=hPB0bepJ-pg">How much would my daily token usage cost in cloud APIs vs running it locally?</a></p>
+<p>先講兩件事。這支是 ASUS 的業配，筆電也是廠商送的，他自己有標明。另外影片只有一分鐘左右，我還沒看，下面的內容是讀他放在 GitHub 上的<a href="https://github.com/coleam00/local-agent-crew">說明文件</a>整理的，數字都是他自己量的。</p>
+<h2>他做了什麼</h2>
+<p>他有一個開源專案叫 Archon，累積了不少 issue。他在一台 128GB 記憶體的筆電上同時跑四個本地 agent，每個拿一張 issue 去看：先分類、找原因、把發現寫回去，簡單的就直接修好開 PR。難的只寫分析，標記起來留給雲端模型規劃。最後合併前他自己都會看過。</p>
+<p>第一天 24 小時的結果：</p>
+<div class='table-wrap'><table><thead><tr>
+<th>項目</th>
+<th>數字</th>
+</tr></thead><tbody>
+<tr><td>處理的 issue</td><td>176 張</td></tr>
+<tr><td>讀進去的 token</td><td>約 1.62 億</td></tr>
+<tr><td>同一個模型走雲端 API</td><td>約 6.60 美元</td></tr>
+<tr><td>筆電電費</td><td>約 0.24 美元</td></tr>
+</tbody></table></div>
+<h2>我覺得要一起看的地方</h2>
+<p>差了 27.5 倍，聽起來很誇張，可是換成金額，一天省下來大概 6 美元多一點。文件裡的電費只算電，筆電的錢沒有算進去，所以為了省 API 費去買一台，這個帳我覺得要另外算。</p>
+<p>還有，他比的是「同一個模型」放雲端跟放本地。平常如果用的是更大更貴的模型，那是另一種比較，品質也不能直接畫等號。</p>
+<p>176 張裡面有 115 張最後標成要交給雲端規劃，差不多三分之二。真的開出 PR 的是 21 個。</p>
+<h2>比較打動我的部分</h2>
+<p>老實說我最喜歡的是他回頭檢查品質那一段。他把前 24 個 PR 一個一個抓下來跑測試，再把修正拿掉重跑一次，看測試會不會真的失敗。24 個裡 20 個沒問題，3 個要再改，1 個重複。有問題的也照寫出來，像是有幾個分支名稱掛錯 issue 編號。</p>
+<p>他的流程裡還有一個設定，要等真正的檢查印出通過、review 也沒問題，修正的迴圈才會結束，模型自己說修好了不算。這個就算不跑本地模型也可以學。</p>
+<h2>對照我自己</h2>
+<p>整套照做的門檻蠻高的，光那台 128GB 的筆電就不便宜。不過他的分法我想先記著：大量讀、初步分類這種事給便宜的模型慢慢跑，需要想清楚的再往上送。昨天寫<a href="2026-12-17-master-one-llm-coding.html">別只用一個模型</a>的時候我猜過他會往這個方向講，這裡算是看到一個實際的例子。</p>
+<h2>還想知道的</h2>
+<ul>
+<li>四個 agent 整天跑，筆電的風扇聲和溫度受不受得了</li>
+<li>換成比較普通的電腦，小一點的模型，分析的準確度會掉多少</li>
+<li>被標成要雲端規劃的那 115 張，後面接著處理又花了多少錢</li>
+</ul>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=hPB0bepJ-pg">How much would my daily token usage cost in cloud APIs vs running it locally?</a>（Cole Medin，ASUS 贊助）</li>
+<li><a href="https://github.com/coleam00/local-agent-crew">coleam00/local-agent-crew</a>（GitHub）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-18-journal.html">← 較新：小院日誌 12/18：把昨天剩的兩支補完</a><a href="2026-12-18-master-ship-100x.html">較舊：Cole Medin：AI 寫程式快一百倍，東西為什麼還是出不了門 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>

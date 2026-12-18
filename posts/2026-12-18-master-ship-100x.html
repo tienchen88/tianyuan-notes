@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：AI 寫程式快一百倍，東西為什麼還是出不了門 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-ship-100x.png" alt="Cole Medin：AI 寫程式快一百倍，東西為什麼還是出不了門" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-18</time></div>
+    <h1 class="post-title">Cole Medin：AI 寫程式快一百倍，東西為什麼還是出不了門</h1>
+  </div>
+  <div class="content">
+<p>Cole Medin 這支的標題我一看就想點：<a href="https://www.youtube.com/watch?v=PZLC3WKuvK8">If We Can Code "100x" Faster With AI, Why Don't We Ship 100x Faster?</a></p>
+<p>片長十三分鐘，我還沒看。不過這次說明欄寫得蠻詳細，章節都有，他還附了影片裡用的 <a href="https://github.com/coleam00/skills/tree/main/.claude/skills/one-problem-prd">one-problem-prd skill</a>。我先把這些讀過，下面是筆記。</p>
+<h2>他問的問題</h2>
+<p>說明欄裡有一段大意是這樣：花一個週末做了個很興奮的東西，再花一個月加功能，結果離上線反而更遠。他把這個叫 slop machine。章節裡還有一段標題是「『我就試一下』從來不會只是小事」，這個標題下得蠻準。</p>
+<h2>那個 skill 在做什麼</h2>
+<p>它會一次問一題，逼你把下面幾件事講清楚：</p>
+<ol>
+<li>這個東西給誰用，可以是自己，也可以是某一種很具體的人</li>
+<li>如果只能解一個問題，解哪個會讓那個人馬上想用</li>
+<li>那個人現在怎麼湊合著過，代價是什麼</li>
+<li>上線之後看什麼數字算成功，現在是多少，目標多少，哪天檢查</li>
+</ol>
+<p>答案寫在規劃文件的最上面，其他點子一個都不刪，全部搬到「以後再說」。之後每冒出一個新功能，就問一次：誰會遇到這件事，不做會怎樣？</p>
+<p>做給自己用的工具，它給的標準很簡單：兩個星期後你還有沒有在用。</p>
+<p>萬一上線後沒效，它建議一次只改一樣再量一次，不然五個一起改，最後也不知道是哪個有用。</p>
+<h2>順便查的</h2>
+<p>他引用的 <a href="https://web.dev/case-studies/vodafone">Vodafone 案例</a>我去查了一下，是 2021 年的。他們拿兩個版本的到達頁做 A/B 測試，主要內容的載入時間從 8.3 秒降到 5.7 秒，銷售多了 8%。會放這個例子，我猜是想說明改一件事、量得出來，比一口氣加很多功能踏實。</p>
+<p>另外也有人從別的角度講同一題。Google 的 DORA 報告這兩年都在看 AI 對軟體交付的影響，<a href="https://www.techtarget.com/it-infrastructure/news/366631712/Google-DORA-Software-delivery-caught-up-to-AI-coding-tools">TechTarget 的整理</a>說，2025 年那份裡交付速度已經跟上來了，穩定度還是受影響。所以「沒有變快」可能也要看是哪一種團隊，一個人做小東西跟大公司卡住的地方應該不太一樣。</p>
+<h2>對照我自己</h2>
+<p>對一個人做小東西來說，「兩個星期後還有沒有在用」這條最好上手，不用埋數據也不用找使用者。</p>
+<p>「以後再說」那一欄我也想試試看。點子有地方放，當下比較不會忍不住就動手。</p>
+<h2>想從片裡確認的</h2>
+<ul>
+<li>他舉的開發票 app 例子，最後到底留下哪一個問題</li>
+<li>修了沒效的時候，他怎麼判斷要繼續改還是放掉</li>
+<li>自己就是唯一使用者的時候，他自己會不會破例</li>
+</ul>
+<p>看完再回來補。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=PZLC3WKuvK8">If We Can Code "100x" Faster With AI, Why Don't We Ship 100x Faster?</a>（Cole Medin，片中有 Eney 的贊助段落）</li>
+<li><a href="https://github.com/coleam00/skills/tree/main/.claude/skills/one-problem-prd">one-problem-prd</a>（GitHub）</li>
+<li><a href="https://web.dev/case-studies/vodafone">Vodafone: A 31% improvement in LCP increased sales by 8%</a>（web.dev）</li>
+<li><a href="https://www.techtarget.com/it-infrastructure/news/366631712/Google-DORA-Software-delivery-caught-up-to-AI-coding-tools">Google DORA: Software delivery caught up to AI coding tools</a>（TechTarget）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-18-master-local-token-cost.html">← 較新：Cole Medin：176 張 issue，雲端 6.6 美元，筆電電費 0.24 美元</a><a href="2026-12-17-journal.html">較舊：小院日誌 12/17：新片排隊，一晚只消化兩支 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
