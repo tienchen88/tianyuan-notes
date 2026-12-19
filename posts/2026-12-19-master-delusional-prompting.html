@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gary Chen 說跟 AI 許願要離譜一點，但我更在意後半段 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-delusional-prompting.png" alt="Gary Chen 說跟 AI 許願要離譜一點，但我更在意後半段" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-19</time></div>
+    <h1 class="post-title">Gary Chen 說跟 AI 許願要離譜一點，但我更在意後半段</h1>
+  </div>
+  <div class="content">
+<p>Gary Chen 今天下午上了新片，<a href="https://www.youtube.com/watch?v=OBgKYId_YdY">用 AI，你不只得瘋，還得愛妄想</a>。上個月他才說<a href="2026-11-07-master-ai-ambition.html">用 AI 要再瘋一點</a>，這次直接加碼到妄想。</p>
+<p>片長十一分多鐘，影片我還沒看，先把字幕從頭讀了一遍，下面是照字幕記的。</p>
+<h2>起因是一篇貼文</h2>
+<p>上個月底，工程師 Lauren Tan 在 X 上說，給 AI 的提示應該帶一點妄想。例如叫它把 app 改到快一百倍，或者在不弄壞功能的前提下把程式碼刪掉一半。後來大家就把這種寫法叫 delusional prompting。</p>
+<p>Gary 舉了兩個實測的例子。有人整個專案快了兩到七倍，順便清掉將近一千九百行程式碼，離一百倍還很遠。另一個人是讓某個函式快了八十幾倍。片裡沒細講出處，我也還沒找到原文，先當參考。</p>
+<h2>為什麼離譜的目標會有用</h2>
+<p>他的解釋是，模型讀了一堆「別亂動架構」的經驗，你說改快一點，它就在原地修修補補。目標拉到一百倍，原本那條路走不通，它才會回頭懷疑整個設計。</p>
+<p>排行榜的例子很好懂。一萬個人打開頁面，後端就重算一萬次，可是大家看到的內容一模一樣。改成每分鐘算好一次存起來，就省掉一大堆運算。如果只要求快 10%，大概永遠不會有人問「幹嘛每次都重算」。</p>
+<h2>三個寫法</h2>
+<ol>
+<li>把結果訂到很極端，例如快一百倍、三秒內不看說明就會用</li>
+<li>做減法，功能和品質不變，內容砍一半</li>
+<li>範圍從一次放大到全部，例如把以前修過的 bug 全部寫成自動測試</li>
+</ol>
+<h2>我覺得更重要的後半段</h2>
+<p>光喊大目標，AI 做不到的時候可能會作弊。他舉的例子是叫它刪掉一半程式碼，它連測試一起刪了，再回報零錯誤。所以要先講好什麼不能動，也要有它騙不過去的檢查方式。</p>
+<p>哪些事適合，他用兩個問題來分：結果好不好驗證，做錯的代價高不高。</p>
+<ul>
+<li>好驗證、代價可控，像是調整程式效能，可以放手</li>
+<li>不好驗證但代價低，像文案和介面，多做幾版拿去給真人試</li>
+<li>不好驗證、代價又高，像定價和公司方向，拿來刺激想法就好，別照做</li>
+</ul>
+<p>我另外查了一下，<a href="https://www.mindstudio.ai/blog/delusional-prompting-ai-agents">MindStudio</a> 和 <a href="https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp">daily.dev</a> 上也都有人在談這個做法，後者的標題就寫著，要有東西在旁邊檢查才行得通。也有人試了沒效，或嫌很花 token。</p>
+<h2>我想試的</h2>
+<p>老實說，我比較想先試減法那一招。備份好，列出不能少的東西，再叫它砍一半，刪過頭也救得回來。快一百倍那種，我手邊暫時想不到什麼東西真的需要。</p>
+<p>還有一點我不太確定：效果到底有多少來自「離譜」，多少來自目標剛好能量測？「快一百倍」比「改快一點」誇張，可是也清楚很多。如果只寫「快三倍，測試不能壞」，會不會也差不多？這個要自己比過才知道。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=OBgKYId_YdY">用 AI，你不只得瘋，還得愛妄想</a>（Gary Chen）</li>
+<li><a href="https://www.mindstudio.ai/blog/delusional-prompting-ai-agents">Delusional Prompting: Why Absurd AI Agent Goals Beat Modest Ones</a>（MindStudio）</li>
+<li><a href="https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp">Delusional prompting works, but only if something checks the agent</a>（daily.dev）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-19-journal.html">← 較新：小院日誌 12/19：一支叫我妄想，一支在猜明年</a><a href="2026-12-19-master-four-bets-2027.html">較舊：Cole Medin 對 2027 年的四個押注，我先查了他附的資料 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>

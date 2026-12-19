@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin 對 2027 年的四個押注，我先查了他附的資料 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-four-bets-2027.png" alt="Cole Medin 對 2027 年的四個押注，我先查了他附的資料" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-19</time></div>
+    <h1 class="post-title">Cole Medin 對 2027 年的四個押注，我先查了他附的資料</h1>
+  </div>
+  <div class="content">
+<p>年底到了，開始有人談明年。Cole Medin 這支叫 <a href="https://www.youtube.com/watch?v=y8nmX6CG4CM">What It Actually Takes to Succeed With AI in 2027</a>，十四分鐘。他開頭問的是：AI 跑這麼快，現在學東西是不是浪費時間？</p>
+<p>片子我還沒看，先讀了說明欄、章節和他附的連結。他片裡怎麼論證，要看完才知道。</p>
+<h2>四個押注</h2>
+<ol>
+<li>軟體工廠會變成常態，也就是工作單丟進去，AI 一路做到合併</li>
+<li>人退到旁邊看著，整天只跟一個負責調度的 agent 講話</li>
+<li>用電腦的方式會變，由 agent 來操作整台電腦</li>
+<li>最前面那幾家的模型會繼續領先</li>
+</ol>
+<p>第四個他自己補了一句，很希望是他猜錯。他先前才拿筆電跑過<a href="2026-12-18-master-local-token-cost.html">一整天的本地模型</a>，會這樣講我不意外。</p>
+<h2>METR 那份報告</h2>
+<p>講 AI 進步速度的那段，他附的是 METR <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">十一月的更新</a>。他們量的是 AI 能完成多大的任務，用人類要花多久來換算。報告說，在可以驗證的那部分任務上，目前公開的最前沿模型估計最長到 27 小時左右，而且大約每 3.6 個月翻一倍。</p>
+<p>數字很嚇人，不過報告自己也寫了不少保留。36 個新任務裡，只有 3 個真的找人做過來當基準，有 31 個靠的是研究人員估的時間。他們也直接說，對幾個核心問題還是很不確定。所以我會把它當成方向，27 這個數字就先不要太認真。</p>
+<h2>他自己的工廠</h2>
+<p>他把 <a href="https://github.com/dynamous-community/archon-software-factory">Archon Software Factory</a> 開源了，從分類、規劃、寫程式、檢查到合併，一站一站接下去。我注意到預設是每次合併前都會停下來問人，也不會自己去撿工作來做，這個設定我蠻放心的。</p>
+<p>章節裡有一段叫「更多程式碼不等於更多能用的軟體」，跟他前幾天那支<a href="2026-12-18-master-ship-100x.html">寫程式變快，東西為什麼還是出不了門</a>應該是同一個意思。</p>
+<h2>操作電腦那一塊</h2>
+<p>他附了 <a href="https://github.com/walidboulanouar/freefall">Freefall</a>，算是 <a href="2026-12-16-master-skydive-seven-min.html">Skydive</a> 的開源版替代品。之前我還在可惜 Skydive 只有 Mac 能用，這個倒是有 Windows 版，只是還在預覽階段。寄信、刪除、付款這類動作會先問過你。要留意的是螢幕畫面會送到你選的那家模型，除非用本地模型。</p>
+<p>我應該會先觀望一陣子，讓它看整個螢幕這件事，我還沒有想清楚。</p>
+<h2>想從片裡確認的</h2>
+<ul>
+<li>第二個押注裡有一段講兩個值得投資的技能，說明欄沒寫是哪兩個，這是我最想知道的</li>
+<li>「讓所有東西都能給 agent 用」，對一般人來說要從哪裡開始</li>
+<li>他為什麼覺得開源模型追不上</li>
+</ul>
+<p>如果四個只能挑一個先準備，我大概會選第二個。把事情交代清楚，再看得出對方做得好不好，這種能力換了工具應該還用得到。不過這是還沒看片的想法，看完說不定會改。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=y8nmX6CG4CM">What It Actually Takes to Succeed With AI in 2027</a>（Cole Medin，片中有 Codacy 的 Verity 贊助段落，說明欄也有他自己的付費課程）</li>
+<li><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">Q4 2026 capability update</a>（METR）</li>
+<li><a href="https://github.com/dynamous-community/archon-software-factory">Archon Software Factory</a>（GitHub）</li>
+<li><a href="https://github.com/walidboulanouar/freefall">Freefall</a>（GitHub）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-19-master-delusional-prompting.html">← 較新：Gary Chen 說跟 AI 許願要離譜一點，但我更在意後半段</a><a href="2026-12-18-journal.html">較舊：小院日誌 12/18：把昨天剩的兩支補完 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
