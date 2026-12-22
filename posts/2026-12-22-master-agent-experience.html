@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cole Medin：每一句都拿高分，客人還是沒買到外套 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-agent-experience.png" alt="Cole Medin：每一句都拿高分，客人還是沒買到外套" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-22</time></div>
+    <h1 class="post-title">Cole Medin：每一句都拿高分，客人還是沒買到外套</h1>
+  </div>
+  <div class="content">
+<p>Cole Medin 這支 <a href="https://www.youtube.com/watch?v=LUknbl8bMIQ">THIS Is What Separates Great AI Agents From Bad Ones</a> 大約二十一分鐘，講的是怎麼判斷一個 AI 客服到底有沒有幫上忙。</p>
+<p>先說一下，我讀的是英文自動字幕和他放在 GitHub 上的 skill，畫面還沒看。</p>
+<h2>63 段高分對話</h2>
+<p>他做了一個假的戶外用品店，配一個 AI 購物助理，再叫 Claude Code 扮客人去聊了 300 次。每一句回覆都有另一個模型當評審打分數。</p>
+<p>300 段裡有 63 段，從頭到尾每一句都在 0.8 分以上。照理說這些客人應該都很滿意，結果真的在聊天裡買到東西的只有 8 段，其他人最後得自己去店裡找。</p>
+<p>還有一次，助理編了一個不存在的訂單編號，客人當場糾正它，評審在正確性那欄還是給滿分。我一開始覺得很扯，想想又蠻合理的。評審只看那一句，看不到後面客人說「不對」，也沒有去查資料庫。</p>
+<h2>改看客人做了什麼</h2>
+<p>他的做法是把整段對話拿來讀，注意客人的反應：同樣的要求有沒有講第二次、有沒有退而求其次、有沒有出手糾正，或是乾脆自己跑去搜尋。</p>
+<p>讀完分成四堆：順利完成、完成了但很折騰、失敗，還有一堆放不屬於這個助理該處理的。他先隨機抽 10 段，評審平均 0.85 分，順利完成的只有 3 段。</p>
+<p><a href="https://github.com/coleam00/skills/tree/main/.claude/skills/agent-experience">Skill 的原始檔</a>我也翻了一下。有個設計我蠻喜歡，模型只負責讀和貼標籤，數數字交給寫死的程式，同一批標籤每次算出來都一樣。範例的說明裡還記了一個糗事：第一版匯出資料時漏掉了訂單追蹤的欄位，負責貼標籤的模型就以為助理在瞎編，其實那個編號是真的。</p>
+<h2>外套明明就有</h2>
+<p>失敗的對話有個共通點，助理說沒有符合預算的，客人自己上網站一篩就找到了。它說 130 美元以下沒有女生的雨衣，店裡其實有一件 99 的。</p>
+<p>原因很單純。搜尋工具最多只回五筆，又沒有價格這個參數，助理就把那五筆當成整間店。</p>
+<p>補上價格篩選之後，問預算的成功率從 25% 變成 32%，老實說進步不多，他查到是篩選的順序又弄錯了。另一類問「我的尺寸有沒有貨」的，倒是從 18% 跳到 73%。這兩版的單句平均分數都是 0.85，只看分數的話，會以為什麼都沒變。</p>
+<h2>我會打折看的地方</h2>
+<ul>
+<li>客人是 Claude 演的，助理也是他故意做得不太好的版本，所以這些百分比看個意思就好，真人的反應可能差很多</li>
+<li>貼標籤的也是模型，他自己說偶爾會不同意它的判斷</li>
+<li>這支有 Conviva 贊助，後段在介紹他們的平台。抽樣會漏掉問題這點倒是有例子，他抽了兩次 10 段，兩次抓到的毛病不一樣</li>
+</ul>
+<h2>對照我自己</h2>
+<p>上次寫 <a href="2026-12-16-master-agents-break-production.html">agent 為什麼一上線就壞</a>的時候，我說自己都是出事了才去看 log。這支讓我想到另一種情況，就是沒出事，可是我得講第二次。</p>
+<p>我沒有客服要顧，用不到那整套。不過平常跟 AI 來回的時候，倒是可以留意自己什麼時候開始重複同一句話，或是想說「算了，這樣也行」。那幾個地方大概就是該改的。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=LUknbl8bMIQ">THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)</a>（Cole Medin，Conviva 贊助，說明欄也有他自己的付費課程）</li>
+<li><a href="https://github.com/coleam00/skills/tree/main/.claude/skills/agent-experience">agent-experience skill</a>（GitHub）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-22-journal.html">← 較新：小院日誌 12/22：冬至，看了一件買不到的雨衣</a><a href="2026-12-19-journal.html">較舊：小院日誌 12/19：一支叫我妄想，一支在猜明年 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
