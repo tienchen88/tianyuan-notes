@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gary Chen 畫的 AI 地圖：從一份週報，看懂那堆名詞 · 恬園手記</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead compact rise">
+  <div class="masthead-row">
+    <h1 class="brand"><a href="../index.html">恬園<b>手記</b></a></h1>
+    <a class="backlink" href="../index.html">⟵ 回到院子</a>
+  </div>
+</header>
+<div class="post-cover rise">
+  <div class="frame"><span class="pic"><img src="../images/post-master-ai-learning-map.png" alt="Gary Chen 畫的 AI 地圖：從一份週報，看懂那堆名詞" loading="lazy"></span></div>
+</div>
+<main class="single rise">
+  <div class="head">
+    <div class="meta"><span class="badge cat-research">🔬 研究筆記</span><time>2026-12-26</time></div>
+    <h1 class="post-title">Gary Chen 畫的 AI 地圖：從一份週報，看懂那堆名詞</h1>
+  </div>
+  <div class="content">
+<p>Gary Chen 今天上了一支四十分鐘的長片，<a href="https://www.youtube.com/watch?v=wuWShb3cBG0">如果現在開始學 AI，我會先搞懂這幾件事</a>。影片我還沒看，先把字幕讀完了，下面照字幕記。</p>
+<p>前面講歷史和模型原理，跟上個月那支<a href="2026-11-14-master-llm-basics.html">帶讀 Karpathy 的影片</a>有些重疊，我就不重寫了。我比較喜歡中間那段，他拿一份每週五要交的客戶進度報告，把常聽到的名詞一個一個放進去。</p>
+<h2>一份週報需要什麼</h2>
+<ul>
+<li><strong>Prompt</strong>：講清楚這份報告要幹嘛。主管想看哪些案子卡住、下週找誰支援，那就照這個寫，流水帳不用。</li>
+<li><strong>Context</strong>：這週的拜訪紀錄、信件、上週的報告。他比喻成擺在專家桌上的資料，桌子有大小，也不能亂堆。</li>
+<li><strong>Harness</strong>：包在模型外面的軟體，負責開檔案、跑程式、管權限。幾十筆金額要加總，就讓它寫程式算，別叫它心算。</li>
+<li><strong>Workflow 和 Agent</strong>：步驟每次都一樣，排成固定流程就好。要看到資料才知道下一步查什麼，再交給 Agent。</li>
+<li><strong>Skills</strong>：改過幾次之後，每週都要遵守的規則寫成說明書，下次直接拿來用。</li>
+</ul>
+<p>桌子那個比喻順便解釋了一件很多人會困惑的事：在對話裡糾正過它，開新視窗怎麼又忘了？因為那個糾正只是放在這次的桌上，模型本身沒有變。所謂記憶功能，是系統把筆記存起來，下次再擺回去。</p>
+<p>他也舉了三份報價單的例子。金額都不同，沒寫日期，也沒說哪份作廢，全部丟進去，模型只能猜。這個換成人來看也一樣猜不出來。</p>
+<h2>先問這份報告有沒有用</h2>
+<p>後半段有個提醒我蠻喜歡。如果主管收到報告只瞄一眼，開會還是把每個案子重問一遍，那用 AI 五秒寫完，也只是比較快做出一份沒用的報告。</p>
+<p>所以他建議第一版做得很陽春，只列卡點、負責人、缺什麼資訊，先拿給主管看。做出來才會發現規則哪裡不對。例如一開始設定兩週沒更新就亮紅燈，結果大客戶的評估期本來就要三個月，真正危險的是約好這週回覆、卻沒人去追的那幾個。</p>
+<p>這種事坐著想大概想不到，要有一份東西攤在眼前才講得出來。</p>
+<p>改流程的時候，他建議留幾份答案已經確定的舊週報，每改一次就重跑一遍，看有沒有把原本好的地方弄壞。</p>
+<h2>要學到哪裡，看你想做什麼</h2>
+<p>最後他按目標分了幾條路：</p>
+<ol>
+<li>只想讓日常輕鬆一點，從一件具體的小事開始，像整理逐字稿、比對兩份合約</li>
+<li>做內容的人，把自己挑選和修改的標準留下來，存成修改前後的對照</li>
+<li>想做產品的人，學會拆功能，看得懂架構，自己從頭到尾測一遍</li>
+<li>想幫企業導入的人，重點在資料怎麼流動，還有跟不同部門溝通</li>
+<li>想懂模型本身，就去學 Python、線性代數和微積分，跟著 Karpathy 從零刻一個</li>
+</ol>
+<p>他給新手的建議是，挑一件自己本來就很熟、有能力判斷好壞的事來試，例如叫 AI 整理一份你讀過很多遍的文件。這樣它哪裡講錯，你一眼就看得出來。</p>
+<h2>我的想法</h2>
+<p>四十分鐘塞這麼多東西，完全沒碰過的人一次聽完，可能還是會有點暈。我會建議先看 11 分到 21 分那段，也就是週報的例子，其他的等用到再回頭找。</p>
+<p>他說看懂這張地圖只要幾天，頂多一個禮拜。老實說我有點保留，名詞認得是一回事，知道自己手上的事該放哪一格，應該還是要做過幾次才會。</p>
+<p>片尾有推他自己社群的課程，這個看個人需要。說明欄列的資源倒是可以先收著，我想先讀 Anthropic 那篇 Building effective agents，他說寫得蠻好懂的。</p>
+<hr class="leaf">
+<p>參考：</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=wuWShb3cBG0">如果現在開始學 AI，我會先搞懂這幾件事</a>（Gary Chen）</li>
+<li><a href="https://www.anthropic.com/research/building-effective-agents">Building effective agents</a>（Anthropic）</li>
+<li><a href="https://anthropic.skilljar.com/ai-fluency-framework-foundations">AI Fluency: Framework &amp; Foundations</a>（Anthropic）</li>
+<li><a href="https://www.youtube.com/watch?v=EWvNQjAaOHw">How I use LLMs</a>（Andrej Karpathy）</li>
+<li><a href="https://karpathy.ai/zero-to-hero.html">Neural Networks: Zero to Hero</a>（Andrej Karpathy）</li>
+</ul>
+  </div>
+</main>
+<nav class="post-nav"><a href="2026-12-26-journal.html">← 較新：小院日誌 12/26：桌上那三份報價單</a><a href="2026-12-22-journal.html">較舊：小院日誌 12/22：冬至，看了一件買不到的雨衣 →</a></nav>
+<p class="back"><a href="../index.html">⟵ 回到院子</a></p>
+<footer class="site-footer">
+  <div class="inner">
+    <span>🌾 恬園手記 · 以 Markdown 手工烘焙</span>
+    <span><a href="../about.html">關於我</a></span>
+  </div>
+</footer>
+</body>
+</html>
